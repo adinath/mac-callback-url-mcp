@@ -1,0 +1,10 @@
+[project]
+name = "mac-callback-url-mcp"
+version = "0.1.0"
+description = "Local MCP server for Mac OS actions via x-callback-url and Apple Shortcuts"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+]
+
